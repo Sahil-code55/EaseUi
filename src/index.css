@@ -33,3 +33,60 @@ body {
 .animate-fadeIn {
   animation: fadeIn 0.3s ease-out;
 }
+
+
+.preview-card {
+  animation: previewFloat 5s ease-in-out infinite;
+}
+
+.preview-shine {
+  animation: previewShine 4s ease-in-out infinite;
+}
+
+@keyframes previewShine {
+  0% {
+    left: -80%;
+  }
+
+  45%,
+  100% {
+    left: 130%;
+  }
+}
+
+@keyframes previewFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+[data-theme="dark"] .preview-shine {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.08),
+    transparent
+  );
+}
+
+/* Hide scrollbar but keep scrolling */
+.hide-scrollbar {
+  scrollbar-width: none; 
+  -ms-overflow-style: none; 
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; 
+}
+html {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}

@@ -12,7 +12,7 @@ const Navbar = () => {
   console.log("this is theme->", mode);
 
   return (
-    <nav className="h-16 w-full flex items-center justify-between px-8">
+    <nav className="h-20 w-full flex items-center justify-between px-8">
       <div className="flex items-center gap-10">
         <h1
           onClick={() => navigate("/")}
@@ -34,12 +34,12 @@ const Navbar = () => {
       <ul className="hidden md:flex items-center gap-6 text-gray-500">
         <li
           onClick={() => navigate("components")}
-          className="cursor-pointer hover:text-black"
+          className="cursor-pointer hover:text-blue-400"
         >
           Components
         </li>
-        <li className="cursor-pointer hover:text-black">About</li>
-        <li className="cursor-pointer hover:text-black">Templates</li>
+        <li className="cursor-pointer hover:text-blue-400">About</li>
+        <li className="cursor-pointer hover:text-blue-400">Templates</li>
         {mode === "dark" && (
           <li
             className="cursor-pointer p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800"

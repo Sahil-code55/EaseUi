@@ -33,15 +33,15 @@ const ComponentLayout = ({}: Props) => {
           md:translate-x-0
         `}
       >
-        <h2 className="text-md font-bold mb-6">Components</h2>
+        <h2 className="text-lg text-blue-400 font-bold mb-6">Components</h2>
         <ul className="flex flex-col gap-2">
           {components.map((item) => (
             <li
               onClick={() => navigate(item.toLowerCase())}
               key={item}
-              className={`cursor-pointer hover:text-black text-md hover:translate-x-1 transition-all duration-200 ease-in-out ${
+              className={`cursor-pointer hover:text-blue-400 text-md hover:translate-x-1 transition-all duration-200 ease-in-out ${
                 location.pathname === `/components/${item.toLowerCase()}`
-                  ? "text-black"
+                  ? "text-blue-400"
                   : "text-gray-400"
               }`}
             >
@@ -51,7 +51,7 @@ const ComponentLayout = ({}: Props) => {
         </ul>
       </aside>
 
-      <div className="flex-1 ml-10 overflow-auto h-screen p-6">
+      <div className="flex-1 ml-10 hide-scrollbar overflow-auto h-screen p-6">
         <button
           className="md:hidden mb-4 text-gray-700"
           onClick={() => setSidebarOpen(!sidebarOpen)}
