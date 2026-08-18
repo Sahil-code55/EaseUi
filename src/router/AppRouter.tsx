@@ -8,6 +8,8 @@ import ModalPage from "@/pages/components/ModalPage";
 import InputPage from "@/pages/components/InputPage";
 import NavbarPage from "@/pages/components/NavbarPage";
 import ToolTip from "@/pages/components/ToolTip";
+import AboutPage from "@/pages/components/AboutPage";
+import TemplatesPage from "@/pages/components/TemplatesPage";
 
 
 type Props = {};
@@ -21,6 +23,14 @@ const AppRouter = ({}: Props) => {
         {
           index: true,
           element: <HomePage />,
+        },
+        {
+          path: "about",
+          element:<AboutPage/>
+        },
+        {
+          path: "templates",
+          element:<TemplatesPage/>
         },
         {
           path: "components",

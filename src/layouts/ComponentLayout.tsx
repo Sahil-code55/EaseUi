@@ -52,12 +52,13 @@ const ComponentLayout = ({}: Props) => {
       </aside>
 
       <div className="flex-1 ml-10 hide-scrollbar overflow-auto h-screen p-6">
-        <button
+        {/* <button
           className="md:hidden mb-4 text-gray-700"
           onClick={() => setSidebarOpen(!sidebarOpen)}
         >
           <Menu size={24} />
-        </button>
+        </button> */}
+        <ComponetsHome/>
 
         <Outlet />
       </div>

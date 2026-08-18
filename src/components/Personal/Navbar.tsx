@@ -2,6 +2,7 @@ import { toggleTheme } from "@/features/ThemeSlice";
 import { Moon, Search, Sun } from "lucide-react";
 import { useDispatch, useSelector } from "react-redux";
 import { useNavigate } from "react-router";
+import { Loader } from 'lucide-react';
 
 const Navbar = () => {
   const navigate = useNavigate();
@@ -18,7 +19,14 @@ const Navbar = () => {
           onClick={() => navigate("/")}
           className="font-bold text-2xl cursor-pointer"
         >
-          EaseUi
+          <div className="flex items-center justify-between gap-2">
+            <div className="items-center flex justify-center  text-white rounded-xl p-1.5 bg-gradient-to-br from-purple-700 via-blue-500 to-sky-700 ">
+            <Loader />
+            </div>
+            
+               EaseUi
+          </div>
+        
         </h1>
 
         <div className="hidden sm:flex items-center bg-transparent rounded-md px-3 py-1.5 shadow-xs shadow-gray-300 border border-gray-200">
@@ -32,14 +40,25 @@ const Navbar = () => {
       </div>
 
       <ul className="hidden md:flex items-center gap-6 text-gray-500">
+
         <li
           onClick={() => navigate("components")}
-          className="cursor-pointer hover:text-blue-400"
-        >
+          className="cursor-pointer hover:text-blue-400">
           Components
         </li>
-        <li className="cursor-pointer hover:text-blue-400">About</li>
-        <li className="cursor-pointer hover:text-blue-400">Templates</li>
+
+        <li
+        onClick={()=> navigate("about")}
+        className="cursor-pointer hover:text-blue-400">
+        About
+        </li>
+
+        <li 
+         onClick={()=> navigate("templates")}
+        className="cursor-pointer hover:text-blue-400">
+        Templates
+        </li>
+
         {mode === "dark" && (
           <li
             className="cursor-pointer p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800"
