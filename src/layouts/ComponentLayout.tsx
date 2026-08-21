@@ -2,6 +2,8 @@ import { useState } from "react";
 import { Outlet, useLocation, useNavigate } from "react-router";
 import { Menu } from "lucide-react";
 
+
+
 type Props = {};
 
 const ComponentLayout = ({}: Props) => {
@@ -22,11 +24,12 @@ const ComponentLayout = ({}: Props) => {
   ];
 
   return (
-    <div className="flex min-h-screen text-gray-900">
+    <div className="flex min-h-screen text-[var(--text-color)]">
       <aside
         className={`
           w-64 p-6 flex flex-col
-          border-r border-gray-200
+          border-r border-[var(--border-color)]
+          bg-[var(--bg-color)]
           fixed md:static top-0 left-0 h-full z-20
           transform ${sidebarOpen ? "translate-x-0" : "-translate-x-full"} 
           transition-transform duration-300 ease-in-out
@@ -52,13 +55,6 @@ const ComponentLayout = ({}: Props) => {
       </aside>
 
       <div className="flex-1 ml-10 hide-scrollbar overflow-auto h-screen p-6">
-        {/* <button
-          className="md:hidden mb-4 text-gray-700"
-          onClick={() => setSidebarOpen(!sidebarOpen)}
-        >
-          <Menu size={24} />
-        </button> */}
-        <ComponetsHome/>
 
         <Outlet />
       </div>

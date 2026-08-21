@@ -4,13 +4,15 @@ import ComponentDemo from "../ComponentsDemo";
 import PropsTable from "@/components/Personal/PropsTable";
 
 const ButtonPage = () => {
-  const basicUsageCode = `
+  
+const basicUsageCode = `
 import { Button } from "@/components/Button/Button"
 
 <Button variant="primary" animation="scaleIn" hoverAnimation="jiggle" size="sm">Jiggle</Button>
 <Button variant="secondary" animation="slideUp" hoverAnimation="bounce" size="lg">Bounce</Button>
 <Button variant="destructive" animation="fadeIn" size="xl">Scale</Button>
-<Button variant="dark" animation="bounceIn" hoverAnimation="none" size="sm">Dark</Button>`;
+<Button variant="dark" animation="bounceIn" hoverAnimation="none" size="sm">Dark</Button>
+`;
 
   const propsData = [
     {
@@ -48,7 +50,7 @@ import { Button } from "@/components/Button/Button"
         >
           Button
         </p>
-        <p className="text-lg text-gray-600">
+        <p className="text-lg text-gray-600 dark:text-zinc-400">
           Displays a button or a component that looks like a button.
         </p>
       </header>

@@ -9,9 +9,9 @@ interface PropsTableProps {
 
 const PropsTable = ({ data }: PropsTableProps) => {
   return (
-    <div className="overflow-hidden rounded-lg border border-gray-200 shadow-sm">
+    <div className="overflow-hidden rounded-lg border border-gray-200 dark:border-zinc-800 shadow-sm">
       <table className="w-full">
-        <thead className="">
+        <thead className="bg-gray-50 dark:bg-zinc-900 text-gray-900 dark:text-zinc-200">
           <tr>
             <th className="px-4 py-3 text-left text-sm font-semibold ">Prop</th>
             <th className="px-4 py-3 text-left text-sm font-semibold ">Type</th>
@@ -23,19 +23,19 @@ const PropsTable = ({ data }: PropsTableProps) => {
             </th>
           </tr>
         </thead>
-        <tbody className="divide-y divide-gray-200">
+        <tbody className="divide-y divide-gray-200 dark:divide-zinc-800">
           {data.map((row, i) => (
-            <tr key={i} className="hover:bg-gray-50 transition-colors">
-              <td className="px-4 py-3 text-sm font-mono text-blue-600">
+            <tr key={i} className="hover:bg-gray-50 dark:hover:bg-zinc-400/30 transition-colors">
+              <td className="px-4 py-3 text-sm font-mono text-blue-600 dark:text-blue-400">
                 {row.prop}
               </td>
-              <td className="px-4 py-3 text-sm font-mono text-gray-600">
+              <td className="px-4 py-3 text-sm font-mono text-gray-800 dark:text-zinc-400">
                 {row.type}
               </td>
-              <td className="px-4 py-3 text-sm font-mono text-gray-500">
+              <td className="px-4 py-3 text-sm font-mono text-gray-500 dark:text-zinc-500">
                 {row.default}
               </td>
-              <td className="px-4 py-3 text-sm text-gray-700">
+              <td style={{color:"gray"}} className="px-4 py-3 text-sm text-gray-900 dark:text-zinc-300">
                 {row.description}
               </td>
             </tr>

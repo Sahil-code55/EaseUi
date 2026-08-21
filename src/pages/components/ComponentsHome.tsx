@@ -1,10 +1,4 @@
-import {
-  Accessibility,
-  ArrowRight,
-  Code2,
-  Palette,
-  Sparkles,
-  Zap,
+import { Accessibility, ArrowRight, Code2, Palette, Sparkles, Zap,
 } from "lucide-react";
 import { Link } from "react-router";
 
@@ -154,76 +148,74 @@ const ComponentsHome = () => {
   );
 };
 
-
-
 /* Feature Card */
 
-// const FeatureCard = ({
-//   icon,
-//   title,
-//   description,
-// }: {
-//   icon: React.ReactNode;
-//   title: string;
-//   description: string;
-// }) => {
-//   return (
-//     <div className="rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-4 transition hover:border-blue-500/30">
-//       <div className="flex items-center gap-3">
-//         <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-purple-500 via-blue-500 to-sky-400 text-white">
-//           {icon}
-//         </div>
+const FeatureCard = ({
+  icon,
+  title,
+  description,
+}: {
+  icon: React.ReactNode;
+  title: string;
+  description: string;
+}) => {
+  return (
+    <div className="rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-4 transition hover:border-blue-500/30">
+      <div className="flex items-center gap-3">
+        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-purple-500 via-blue-500 to-sky-400 text-white">
+          {icon}
+        </div>
 
-//         <div>
-//           <h3 className="text-sm font-semibold">
-//             {title}
-//           </h3>
+        <div>
+          <h3 className="text-sm font-semibold">
+            {title}
+          </h3>
 
-//           <p className="mt-0.5 text-xs text-[var(--muted-color)]">
-//             {description}
-//           </p>
-//         </div>
-//       </div>
-//     </div>
-//   );
-// };
+          <p className="mt-0.5 text-xs text-[var(--muted-color)]">
+            {description}
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+};
 
 /* Component Card */
 
-// const ComponentCard = ({
-//   component,
-// }: {
-//   component: (typeof components)[number];
-// }) => {
-//   return (
-//     <Link
-//       to={component.route}
-//       className="group rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 transition duration-200 hover:-translate-y-0.5 hover:border-blue-500/40 hover:shadow-lg hover:shadow-blue-500/5"
-//     >
-//       <div
-//         className={`flex h-11 w-11 items-center justify-center rounded-xl ${component.color} text-sm font-bold text-white`}
-//       >
-//         {component.icon}
-//       </div>
+const ComponentCard = ({
+  component,
+}: {
+  component: (typeof components)[number];
+}) => {
+  return (
+    <Link
+      to={component.route}
+      className="group rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 transition duration-200 hover:-translate-y-0.5 hover:border-blue-500/40 hover:shadow-lg hover:shadow-blue-500/5"
+    >
+      <div
+        className={`flex h-11 w-11 items-center justify-center rounded-xl ${component.color} text-sm font-bold text-white`}
+      >
+        {component.icon}
+      </div>
 
-//       <h3 className="mt-4 text-base font-semibold">
-//         {component.name}
-//       </h3>
+      <h3 className="mt-4 text-base font-semibold">
+        {component.name}
+      </h3>
 
-//       <p className="mt-2 min-h-[40px] text-xs leading-5 text-[var(--muted-color)]">
-//         {component.description}
-//       </p>
+      <p className="mt-2 min-h-[40px] text-xs leading-5 text-[var(--muted-color)]">
+        {component.description}
+      </p>
 
-//       <div className="mt-4 flex items-center gap-1.5 text-xs font-medium text-blue-500">
-//         View component
+      <div className="mt-4 flex items-center gap-1.5 text-xs font-medium text-blue-500">
+        View component
 
-//         <ArrowRight
-//           size={14}
-//           className="transition-transform duration-200 group-hover:translate-x-1"
-//         />
-//       </div>
-//     </Link>
-//   );
-// };
+        <ArrowRight
+          size={14}
+          className="transition-transform duration-200 group-hover:translate-x-1"
+        />
+      </div>
+    </Link>
+  );
+};
 
 export default ComponentsHome;

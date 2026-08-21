@@ -29,33 +29,33 @@ const Navbar = () => {
         
         </h1>
 
-        <div className="hidden sm:flex items-center bg-transparent rounded-md px-3 py-1.5 shadow-xs shadow-gray-300 border border-gray-200">
-          <Search size={18} className="text-gray-500" />
+        <div className="hidden sm:flex items-center bg-transparent rounded-md px-3 py-1.5 shadow-xs shadow-gray-300 dark:shadow-none border border-gray-200 dark:border-zinc-800">
+          <Search size={18} className="text-gray-500 dark:text-zinc-400" />
           <input
             type="text"
             placeholder="Search components"
-            className="ml-2 bg-transparent outline-none text-sm text-gray-700 placeholder-gray-400"
+            className="ml-2 bg-transparent outline-none text-sm text-gray-700 dark:text-zinc-200 placeholder-gray-400 dark:placeholder-zinc-500"
           />
         </div>
       </div>
 
-      <ul className="hidden md:flex items-center gap-6 text-gray-500">
+      <ul className="hidden md:flex items-center gap-6 text-gray-500 dark:text-zinc-400">
 
         <li
           onClick={() => navigate("components")}
-          className="cursor-pointer hover:text-blue-400">
+          className="cursor-pointer hover:text-blue-400 dark:hover:text-blue-400">
           Components
         </li>
 
         <li
         onClick={()=> navigate("about")}
-        className="cursor-pointer hover:text-blue-400">
+        className="cursor-pointer hover:text-blue-400 dark:hover:text-blue-400">
         About
         </li>
 
         <li 
          onClick={()=> navigate("templates")}
-        className="cursor-pointer hover:text-blue-400">
+        className="cursor-pointer hover:text-blue-400 dark:hover:text-blue-400">
         Templates
         </li>
 
@@ -78,7 +78,7 @@ const Navbar = () => {
       </ul>
 
       {/* Mobile Hamburger */}
-      <button className="md:hidden text-gray-700">☰</button>
+      <button className="md:hidden text-gray-700 dark:text-zinc-200">☰</button>
     </nav>
   );
 };

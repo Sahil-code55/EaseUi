@@ -1,16 +1,22 @@
 @import "tailwindcss";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 :root {
   --bg-color: #ffffff;
-  --text-color: #000000;
+  --text-color: #18181b;
   --primary-color: #2563eb;
-  /* --card-bg: #f3f4f6; */
+  --card-bg: #ffffff;
+  --border-color: #e4e4e7;
+  --muted-color: #71717a;
 }
 
 [data-theme="dark"] {
-  --bg-color: #18181b;
+  --bg-color: #09090b;
   --text-color: #f4f4f5;
   --primary-color: #3b82f6;
-  --card-bg: #27272a;
+  --card-bg: #18181b;
+  --border-color: #27272a;
+  --muted-color: #a1a1aa;
 }
 
 body {

@@ -27,8 +27,8 @@ const CodeBlock = ({ code, language = "tsx" }: CodeBlockProps) => {
           {copied ? "Copied!" : "Copy"}
         </button>
       </div>
-      <pre className="bg-gray-50 border border-t-0 border-gray-200 p-4 rounded-b-md overflow-x-auto">
-        <code className="text-sm text-gray-800">{code}</code>
+      <pre className="bg-gray-50 dark:bg-zinc-950 border border-t-0 border-gray-200 dark:border-zinc-800 p-4 rounded-b-md overflow-x-auto">
+        <code className="text-sm text-gray-800 dark:text-zinc-200">{code}</code>
       </pre>
     </div>
   );

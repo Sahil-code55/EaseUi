@@ -15,8 +15,8 @@ const navbarVariants = cva(
       variant: {
         dark: "bg-slate-900 text-white",
         light: "bg-white text-gray-800 shadow",
-        primary: "bg-indigo-600 text-white",
-        glass: "backdrop-blur-md bg-white/10 text-white border border-white/20",
+        primary: "bg-cyan-900 text-white shadow-md",
+      glass:"backdrop-blur-md bg-slate-900/60 text-white border border-white/20 shadow-lg",
       },
       size: {
         default: "h-16",
@@ -88,7 +88,7 @@ const Navbar = forwardRef<HTMLElement, NavbarProps>(
         {...props}
       >
         <h1>Logo</h1>
-        <div className="flex gap-5">
+        <div className="flex gap-5  ">
           <a href="">Home</a>
           <a href="">About</a>
           <a href="">Customer</a>

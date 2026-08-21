@@ -10,6 +10,7 @@ import NavbarPage from "@/pages/components/NavbarPage";
 import ToolTip from "@/pages/components/ToolTip";
 import AboutPage from "@/pages/components/AboutPage";
 import TemplatesPage from "@/pages/components/TemplatesPage";
+import ComponentsHome from "@/pages/components/ComponentsHome";
 
 
 type Props = {};
@@ -36,6 +37,10 @@ const AppRouter = ({}: Props) => {
           path: "components",
           element: <ComponentLayout />,
           children: [
+            {
+              index: true,
+              element: <ComponentsHome />,
+            },
             {
               path: "button",
               element: <ButtonPage />,
