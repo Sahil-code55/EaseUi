@@ -16,7 +16,7 @@ const navbarVariants = cva(
         dark: "bg-slate-900 text-white",
         light: "bg-white text-gray-800 shadow",
         primary: "bg-cyan-900 text-white shadow-md",
-      glass:"backdrop-blur-md bg-slate-900/60 text-white border border-white/20 shadow-lg",
+      glass:"backdrop-blur-md bg-slate-900/10 text-white border border-white/20 shadow-lg",
       },
       size: {
         default: "h-16",

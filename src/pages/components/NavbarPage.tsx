@@ -37,11 +37,6 @@ const NavbarPage = () => {
   },
 ];
 
- const usageCode = `import { Navbar } from "@/components/navbar";
-<Navbar
-  variant="light"
-  size="default"
-/>`;
 
 const lightNavbarCode = `import { Navbar } from "@/components/navbar";
 
@@ -72,10 +67,7 @@ const glassNavbarCode = `import { Navbar } from "@/components/navbar";
         </p>
       </header>
 
-      <section className="space-y-4">
-        <h2 className="text-2xl font-semibold">
-          Usage
-        </h2>
+     
 
   <section className="space-y-4">
   <h2 className="text-2xl font-semibold">
@@ -101,7 +93,7 @@ const glassNavbarCode = `import { Navbar } from "@/components/navbar";
       </ComponentDemo>
   </div>
 </section>
-      </section>
+      
 
     <section className="space-y-4">
   <h2 className="text-2xl font-semibold">

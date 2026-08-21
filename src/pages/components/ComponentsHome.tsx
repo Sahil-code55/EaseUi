@@ -32,13 +32,6 @@ const components = [
     route: "/components/input",
   },
   {
-    name: "Form",
-    description: "Structured forms for collecting user information.",
-    icon: "F",
-    color: "bg-red-500",
-    route: "/components/form",
-  },
-  {
     name: "Navbar",
     description: "Navigation patterns for modern interfaces.",
     icon: "N",

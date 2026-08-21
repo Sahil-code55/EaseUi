@@ -11,6 +11,8 @@ import ToolTip from "@/pages/components/ToolTip";
 import AboutPage from "@/pages/components/AboutPage";
 import TemplatesPage from "@/pages/components/TemplatesPage";
 import ComponentsHome from "@/pages/components/ComponentsHome";
+import CarouselPage from "@/pages/components/CarouselPage";
+import LayoutPage from "@/pages/components/LayoutPage";
 
 
 type Props = {};
@@ -64,6 +66,14 @@ const AppRouter = ({}: Props) => {
             {
               path: "toolTip",
               element: <ToolTip />,
+            },
+            {
+              path: "carousel",
+              element: <CarouselPage />,
+            },
+            {
+              path: "layout",
+              element: <LayoutPage />,
             },
           ],
         },

@@ -1,11 +1,9 @@
 import {
   ArrowRight,
-  Bell,
   ChevronLeft,
   ChevronRight,
   Info,
   Menu,
-  Search,
 } from "lucide-react";
 import { Link } from "react-router";
 

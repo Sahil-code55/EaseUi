@@ -1,14 +1,5 @@
 
 
-// type Props = {};
-
-// const HomePage = ({}: Props) => {
-//   return <div>HomePage</div>;
-// };
-
-// export default HomePage;
-
-
 import {
   ArrowRight,
   Check,
@@ -25,6 +16,7 @@ import { Link } from "react-router";
 type Props = {};
 
 const HomePage = ({}: Props) => {
+  
   const components = [
     {
       name: "Buttons",

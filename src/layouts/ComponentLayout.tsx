@@ -25,6 +25,15 @@ const ComponentLayout = ({}: Props) => {
 
   return (
     <div className="flex min-h-screen text-[var(--text-color)]">
+      {/* Mobile Sidebar Toggle */}
+      <button
+        onClick={() => setSidebarOpen(!sidebarOpen)}
+        className="md:hidden fixed top-4 right-4 z-30 p-2 rounded-md bg-[var(--bg-color)] border border-[var(--border-color)] cursor-pointer"
+        aria-label="Toggle Sidebar"
+      >
+        <Menu className="h-5 w-5" />
+      </button>
+
       <aside
         className={`
           w-64 p-6 flex flex-col
